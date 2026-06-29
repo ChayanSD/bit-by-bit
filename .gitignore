@@ -1,0 +1,19 @@
+# Compiled binaries
+a.out
+*.out
+*.exe
+*.o
+*.a
+*.so
+ 
+# Build directories
+build/
+bin/
+ 
+# macOS
+.DS_Store
+ 
+# Editor
+.vscode/
+*.swp
+ 
